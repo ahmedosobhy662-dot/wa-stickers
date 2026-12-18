@@ -1,0 +1,46 @@
+# كل ما تضيف/تمسح ملفات في مجلد stickers/ ده بيحوّلها لملصقات واتساب ويحدّث الكتالوج تلقائيًا
+name: تحديث الملصقات
+
+on:
+  push:
+    branches: [main]
+    paths: ["stickers/**", "tools/**", ".github/workflows/stickers.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stickers
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: تثبيت الأدوات
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install --quiet "pillow>=11"
+      - name: تحويل الملصقات
+        run: python3 tools/build_catalog.py . | tee convert.log
+      - name: حفظ النتيجة
+        run: |
+          git config user.name "stickers-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A catalog
+          if git diff --cached --quiet; then echo "لا تغيير"; exit 0; fi
+          git commit -m "تحديث كتالوج الملصقات"
+          git pull --rebase origin main
+          git push
+      - name: ملخص
+        if: always()
+        run: |
+          echo '### نتيجة تحويل الملصقات' >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
+          cat convert.log >> $GITHUB_STEP_SUMMARY || true
+          echo '```' >> $GITHUB_STEP_SUMMARY

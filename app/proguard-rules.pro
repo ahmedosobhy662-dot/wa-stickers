@@ -1,0 +1,2 @@
+-keep class app.mulsaqati.StickerContentProvider { *; }
+-dontwarn org.slf4j.**

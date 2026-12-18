@@ -1,0 +1,74 @@
+{
+ "أمثلة/بحبك متحرك 😍.gif": {
+  "animated": true,
+  "files": [
+   "44015bf25ccf/37564611eb9a.webp"
+  ],
+  "ok": true,
+  "sha": "e9724ba4cced8faac03eac54e30b176326038cc2",
+  "video": null
+ },
+ "أمثلة/بنط 😆.gif": {
+  "animated": true,
+  "files": [
+   "44015bf25ccf/c730a60fedf4.webp"
+  ],
+  "ok": true,
+  "sha": "6e467b55d80320b1674f20b43b3e4f682fc4131d",
+  "video": null
+ },
+ "أمثلة/زعلان 😢.png": {
+  "animated": false,
+  "files": [
+   "44015bf25ccf/aa9744ef0de2.webp"
+  ],
+  "ok": true,
+  "sha": "dbd04aa04ab35fb98b7a4f8ef067688c1b195416",
+  "video": null
+ },
+ "أمثلة/ضحكة 😄.png": {
+  "animated": false,
+  "files": [
+   "44015bf25ccf/9a0645f09688.webp"
+  ],
+  "ok": true,
+  "sha": "9276cd9cee192c2ac8503d2139727f5421b1c8b3",
+  "video": null
+ },
+ "أمثلة/غمزة 😉.png": {
+  "animated": false,
+  "files": [
+   "44015bf25ccf/840e1f8ec74e.webp"
+  ],
+  "ok": true,
+  "sha": "8cc310583a11c7fae0b6f11961ac47c0f6b1ce41",
+  "video": null
+ },
+ "أمثلة/مفاجأة 😮.gif": {
+  "animated": true,
+  "files": [
+   "44015bf25ccf/a30f2fd6542f.webp"
+  ],
+  "ok": true,
+  "sha": "aaeb1631c99b5129ae0ef12b68cc0c089f72691b",
+  "video": null
+ },
+ "أمثلة/مندهش 😮.png": {
+  "animated": false,
+  "files": [
+   "44015bf25ccf/6bf4d007855b.webp"
+  ],
+  "ok": true,
+  "sha": "1072f574145caf89895840acfe5ec2f4a073b25e",
+  "video": null
+ },
+ "أمثلة/هزة راس 🙂.gif": {
+  "animated": true,
+  "files": [
+   "44015bf25ccf/baeb2f132de4.webp"
+  ],
+  "ok": true,
+  "sha": "2755e59c1ef59c3afe92543c156eacceb6b6987f",
+  "video": null
+ }
+}

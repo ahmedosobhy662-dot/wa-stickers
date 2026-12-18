@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "version": 1,
+ "updated": "2026-12-18T23:52:34+00:00",
+ "categories": [
+  {
+   "id": "44015bf25ccf",
+   "name": "أمثلة",
+   "stickers": [
+    {
+     "id": "37564611eb9a",
+     "url": "44015bf25ccf/37564611eb9a.webp",
+     "animated": true,
+     "emojis": [
+      "😍"
+     ],
+     "title": "بحبك متحرك"
+    },
+    {
+     "id": "c730a60fedf4",
+     "url": "44015bf25ccf/c730a60fedf4.webp",
+     "animated": true,
+     "emojis": [
+      "😆"
+     ],
+     "title": "بنط"
+    },
+    {
+     "id": "aa9744ef0de2",
+     "url": "44015bf25ccf/aa9744ef0de2.webp",
+     "animated": false,
+     "emojis": [
+      "😢"
+     ],
+     "title": "زعلان"
+    },
+    {
+     "id": "9a0645f09688",
+     "url": "44015bf25ccf/9a0645f09688.webp",
+     "animated": false,
+     "emojis": [
+      "😄"
+     ],
+     "title": "ضحكة"
+    },
+    {
+     "id": "840e1f8ec74e",
+     "url": "44015bf25ccf/840e1f8ec74e.webp",
+     "animated": false,
+     "emojis": [
+      "😉"
+     ],
+     "title": "غمزة"
+    },
+    {
+     "id": "a30f2fd6542f",
+     "url": "44015bf25ccf/a30f2fd6542f.webp",
+     "animated": true,
+     "emojis": [
+      "😮"
+     ],
+     "title": "مفاجأة"
+    },
+    {
+     "id": "6bf4d007855b",
+     "url": "44015bf25ccf/6bf4d007855b.webp",
+     "animated": false,
+     "emojis": [
+      "😮"
+     ],
+     "title": "مندهش"
+    },
+    {
+     "id": "baeb2f132de4",
+     "url": "44015bf25ccf/baeb2f132de4.webp",
+     "animated": true,
+     "emojis": [
+      "🙂"
+     ],
+     "title": "هزة راس"
+    }
+   ],
+   "videos": []
+  }
+ ]
+}
