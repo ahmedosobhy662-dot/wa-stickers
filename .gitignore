@@ -3,5 +3,6 @@ build/
 app/build/
 local.properties
 *.jks
+!signing/*.enc
 *.keystore
 .idea/

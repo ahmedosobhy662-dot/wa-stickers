@@ -4,7 +4,7 @@ name: بناء التطبيق
 on:
   push:
     branches: [main]
-    paths: ["app/**", "*.gradle.kts", "gradle.properties", "gradle/**", ".github/workflows/android.yml"]
+    paths: ["app/**", "signing/**", "*.gradle.kts", "gradle.properties", "gradle/**", ".github/workflows/android.yml"]
   workflow_dispatch:
 
 permissions:
@@ -22,19 +22,20 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
       - name: مفتاح التوقيع
         env:
-          KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
+          SIGNING_PASSWORD: ${{ secrets.SIGNING_PASSWORD }}
         run: |
-          if [ -n "$KEYSTORE_B64" ]; then
-            echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/release.jks"
-            echo "KEYSTORE_FILE=$RUNNER_TEMP/release.jks" >> $GITHUB_ENV
-          else
-            echo "::warning::مفيش مفتاح توقيع في Secrets، هيتبني بمفتاح مؤقت"
+          if [ -z "$SIGNING_PASSWORD" ]; then
+            echo "::error::لازم تضيف SIGNING_PASSWORD في Settings > Secrets and variables > Actions"
+            exit 1
           fi
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in signing/release.jks.enc \
+            -out "$RUNNER_TEMP/release.jks" -pass env:SIGNING_PASSWORD
+          echo "KEYSTORE_FILE=$RUNNER_TEMP/release.jks" >> $GITHUB_ENV
       - name: بناء APK
         env:
-          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
-          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
-          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+          KEYSTORE_PASSWORD: ${{ secrets.SIGNING_PASSWORD }}
+          KEY_PASSWORD: ${{ secrets.SIGNING_PASSWORD }}
+          KEY_ALIAS: mulsaqati
         run: |
           chmod +x gradlew
           ./gradlew --no-daemon assembleRelease \
