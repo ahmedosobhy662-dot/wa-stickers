@@ -47,6 +47,10 @@ jobs:
         with:
           name: mulsaqati-apk
           path: mulsaqati.apk
+      - name: حذف النسخة التجريبية الأولى (غير موقعة)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release delete v1 --cleanup-tag --yes -R ${{ github.repository }} || true
       - name: نشر الإصدار
         uses: softprops/action-gh-release@v2
         with:
