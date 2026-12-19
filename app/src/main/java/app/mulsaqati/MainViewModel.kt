@@ -26,6 +26,7 @@ data class UiState(
     val busy: String? = null,
     val updateUrl: String? = null,
     val whatsappMissing: Boolean = false,
+    val suggestedName: String? = null,
 )
 
 sealed interface UiEvent {
@@ -83,7 +84,12 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         it.copy(selected = sel)
     }
 
-    fun clearSelection() = state.update { it.copy(selected = emptyList(), editing = null) }
+    fun clearSelection() = state.update { it.copy(selected = emptyList(), editing = null, suggestedName = null) }
+
+    /** يختار كل ملصقات القسم مرة واحدة علشان تتضاف كباقة جاهزة. */
+    fun selectCategory(c: Category) = state.update {
+        it.copy(editing = null, selected = c.stickers.map { s -> s.id }, suggestedName = c.name)
+    }
 
     fun startEdit(pack: Pack) = state.update {
         it.copy(editing = pack, selected = pack.stickers.map { s -> s.sourceId })
@@ -122,7 +128,8 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         return null
     }
 
-    fun defaultName(): String = state.value.editing?.name ?: "ملصقاتي ${state.value.packs.size + 1}"
+    fun defaultName(): String = state.value.editing?.name ?: state.value.suggestedName
+        ?: "ملصقاتي ${state.value.packs.size + 1}"
 
     /** يحفظ الاختيار كباقة (أو أكتر) ويبدأ إضافتها لواتساب. */
     fun save(name: String) {
@@ -153,7 +160,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                 }
                 ctx.contentResolver.notifyChange(
                     android.net.Uri.parse("content://${StickerContentProvider.AUTHORITY}/metadata"), null)
-                state.update { it.copy(busy = null, selected = emptyList(), editing = null) }
+                state.update { it.copy(busy = null, selected = emptyList(), editing = null, suggestedName = null) }
                 refreshPacks()
                 if (editing != null && WhatsApp.isAdded(ctx, editing.id)) {
                     toast("اتحدثت الباقة ✓ التعديلات هتظهر في واتساب خلال شوية")
@@ -191,15 +198,48 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         state.update { it.copy(busy = "بنزّل الفيديو…") }
         viewModelScope.launch {
             try {
-                val f = withContext(Dispatchers.IO) {
-                    val dir = File(ctx.cacheDir, "videos").apply { mkdirs() }
-                    File(dir, "${v.id}.mp4").also { if (!it.exists()) Net.download(v.url, it) }
-                }
+                val f = downloadVideo(v)
                 state.update { it.copy(busy = null) }
                 _events.trySend(UiEvent.Launch(WhatsApp.shareVideoIntent(ctx, f)))
             } catch (e: Exception) {
                 state.update { it.copy(busy = null) }
                 toast("مقدرتش أنزّل الفيديو")
+            }
+        }
+    }
+
+    private suspend fun downloadVideo(v: CatVideo): File = withContext(Dispatchers.IO) {
+        val dir = File(ctx.cacheDir, "videos").apply { mkdirs() }
+        File(dir, "${v.id}.mp4").also { if (!it.exists()) Net.download(v.url, it) }
+    }
+
+    /** يحفظ الفيديو في المعرض علشان المستخدم يعمل منه ملصق بصوت من جوه واتساب. */
+    fun saveVideoToGallery(v: CatVideo) {
+        state.update { it.copy(busy = "بنحفظ الفيديو في المعرض…") }
+        viewModelScope.launch {
+            try {
+                val f = downloadVideo(v)
+                if (android.os.Build.VERSION.SDK_INT >= 29) {
+                    withContext(Dispatchers.IO) {
+                        val values = android.content.ContentValues().apply {
+                            put(android.provider.MediaStore.Video.Media.DISPLAY_NAME, "mulsaqati_${v.id}.mp4")
+                            put(android.provider.MediaStore.Video.Media.MIME_TYPE, "video/mp4")
+                            put(android.provider.MediaStore.Video.Media.RELATIVE_PATH, "Movies/Mulsaqati")
+                        }
+                        val resolver = ctx.contentResolver
+                        val uri = resolver.insert(android.provider.MediaStore.Video.Media.EXTERNAL_CONTENT_URI, values)
+                            ?: throw java.io.IOException("insert failed")
+                        resolver.openOutputStream(uri)!!.use { out -> f.inputStream().use { it.copyTo(out) } }
+                    }
+                    state.update { it.copy(busy = null) }
+                    toast("اتحفظ في المعرض ✓ افتح واتساب ← الملصقات ← إنشاء ملصق ← اختار الفيديو ← زرار الصوت ← الصوت الأصلي")
+                } else {
+                    state.update { it.copy(busy = null) }
+                    _events.trySend(UiEvent.Launch(WhatsApp.shareVideoIntent(ctx, f)))
+                }
+            } catch (e: Exception) {
+                state.update { it.copy(busy = null) }
+                toast("مقدرتش أحفظ الفيديو")
             }
         }
     }

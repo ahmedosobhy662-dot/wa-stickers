@@ -19,6 +19,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from concurrent.futures import ProcessPoolExecutor
 from datetime import datetime, timezone
 
 from PIL import Image, ImageSequence
@@ -174,6 +175,32 @@ def export_video(src, mp4_dst, thumb_dst):
         check=True)
 
 
+def convert_entry(job):
+    rel, path, ext, digest, cat_id, sid = job
+    print(f"converting {rel}", flush=True)
+    sticker_rel = f"{cat_id}/{sid}.webp"
+    info = {"sha": digest, "files": [], "animated": False, "ok": False, "video": None}
+    dst = os.path.join(OUT, sticker_rel)
+    problem = None
+    try:
+        if ext in VIDEO_EXT:
+            ok, animated = convert_video_to_sticker(path, dst)
+            mp4_rel, thumb_rel = f"{cat_id}/{sid}.mp4", f"{cat_id}/{sid}.jpg"
+            export_video(path, os.path.join(OUT, mp4_rel), os.path.join(OUT, thumb_rel))
+            info["video"] = {"url": mp4_rel, "thumb": thumb_rel}
+            info["files"] += [mp4_rel, thumb_rel]
+        else:
+            ok, animated = convert_image(path, dst)
+        info["ok"], info["animated"] = ok, animated
+        if ok:
+            info["files"].append(sticker_rel)
+        else:
+            problem = f"{rel}: الملف كبير جدًا ولم يمكن ضغطه لحدود واتساب"
+    except Exception as e:  # noqa: BLE001
+        problem = f"{rel}: {e}"
+    return rel, info, problem
+
+
 def main():
     os.makedirs(SRC, exist_ok=True)
     os.makedirs(OUT, exist_ok=True)
@@ -187,6 +214,7 @@ def main():
     categories = []
     keep = {"catalog.json", "manifest.json"}
     problems = []
+    jobs, pending, cat_order = [], [], []
 
     for cat in sorted(os.listdir(SRC)):
         cat_dir = os.path.join(SRC, cat)
@@ -195,8 +223,6 @@ def main():
         cat_id = short_id(cat)
         out_dir = os.path.join(OUT, cat_id)
         os.makedirs(out_dir, exist_ok=True)
-        stickers, videos = [], []
-
         for name in sorted(os.listdir(cat_dir)):
             path = os.path.join(cat_dir, name)
             ext = os.path.splitext(name)[1].lower()
@@ -210,44 +236,42 @@ def main():
             cached = entry and entry.get("sha") == digest and \
                 all(os.path.exists(os.path.join(OUT, p)) for p in entry.get("files", []))
 
-            if cached:
-                info = entry
-            else:
-                print(f"converting {rel}")
-                info = {"sha": digest, "files": [], "animated": False, "ok": False, "video": None}
-                dst = os.path.join(OUT, sticker_rel)
-                try:
-                    if ext in VIDEO_EXT:
-                        ok, animated = convert_video_to_sticker(path, dst)
-                        mp4_rel, thumb_rel = f"{cat_id}/{sid}.mp4", f"{cat_id}/{sid}.jpg"
-                        export_video(path, os.path.join(OUT, mp4_rel), os.path.join(OUT, thumb_rel))
-                        info["video"] = {"url": mp4_rel, "thumb": thumb_rel}
-                        info["files"] += [mp4_rel, thumb_rel]
-                    else:
-                        ok, animated = convert_image(path, dst)
-                    info["ok"], info["animated"] = ok, animated
-                    if ok:
-                        info["files"].append(sticker_rel)
-                    else:
-                        problems.append(f"{rel}: الملف كبير جدًا ولم يمكن ضغطه لحدود واتساب")
-                except Exception as e:  # noqa: BLE001
-                    problems.append(f"{rel}: {e}")
+            if not cached:
+                jobs.append((rel, path, ext, digest, cat_id, sid))
+            pending.append((cat, cat_id, rel, name, sid, sticker_rel, entry if cached else None))
 
-            new_manifest[rel] = info
-            keep.update(info.get("files", []))
-            title = title_from_name(name)
-            if info.get("ok"):
-                stickers.append({
-                    "id": sid,
-                    "url": sticker_rel,
-                    "animated": bool(info.get("animated")),
-                    "emojis": emojis_from_name(name),
-                    "title": title,
-                })
-            if info.get("video"):
-                videos.append({"id": sid, "url": info["video"]["url"],
-                               "thumb": info["video"]["thumb"], "title": title})
+        cat_order.append((cat, cat_id))
 
+    # التحويل على كل أنوية المعالج مرة واحدة
+    results = {}
+    if jobs:
+        with ProcessPoolExecutor(max_workers=os.cpu_count() or 2) as ex:
+            for rel, info, problem in ex.map(convert_entry, jobs):
+                results[rel] = info
+                if problem:
+                    problems.append(problem)
+
+    per_cat = {}
+    for cat, cat_id, rel, name, sid, sticker_rel, cached_info in pending:
+        info = cached_info or results[rel]
+        stickers, videos = per_cat.setdefault(cat_id, ([], []))
+        new_manifest[rel] = info
+        keep.update(info.get("files", []))
+        title = title_from_name(name)
+        if info.get("ok"):
+            stickers.append({
+                "id": sid,
+                "url": sticker_rel,
+                "animated": bool(info.get("animated")),
+                "emojis": emojis_from_name(name),
+                "title": title,
+            })
+        if info.get("video"):
+            videos.append({"id": sid, "url": info["video"]["url"],
+                           "thumb": info["video"]["thumb"], "title": title})
+
+    for cat, cat_id in cat_order:
+        stickers, videos = per_cat.get(cat_id, ([], []))
         if stickers or videos:
             categories.append({"id": cat_id, "name": cat, "stickers": stickers, "videos": videos})
 

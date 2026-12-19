@@ -84,6 +84,7 @@ fun AppScreen(vm: MainViewModel) {
     var nameDialog by remember { mutableStateOf(false) }
     var deleteTarget by remember { mutableStateOf<Pack?>(null) }
     var videoTarget by remember { mutableStateOf<CatVideo?>(null) }
+    var aboutOpen by remember { mutableStateOf(false) }
 
     val addLauncher = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { r ->
         val err = r.data?.getStringExtra("validation_error")
@@ -125,6 +126,7 @@ fun AppScreen(vm: MainViewModel) {
                 },
                 actions = {
                     IconButton(onClick = vm::refresh) { Icon(Icons.Default.Refresh, "تحديث") }
+                    IconButton(onClick = { aboutOpen = true }) { Icon(Icons.Default.Info, "عن التطبيق") }
                 },
                 colors = TopAppBarDefaults.topAppBarColors(
                     containerColor = Green, titleContentColor = Color.White,
@@ -169,7 +171,12 @@ fun AppScreen(vm: MainViewModel) {
             }
             if (s.loading) LinearProgressIndicator(Modifier.fillMaxWidth())
             when (tab) {
-                0 -> LibraryTab(s, vm::toggle, onVideo = { videoTarget = it }, onRetry = vm::refresh)
+                0 -> LibraryTab(s, vm::toggle, onVideo = { videoTarget = it }, onRetry = vm::refresh,
+                    onAddCategory = { c ->
+                        vm.selectCategory(c)
+                        val err = vm.validate()
+                        if (err != null) Toast.makeText(ctx, err, Toast.LENGTH_LONG).show() else nameDialog = true
+                    })
                 else -> PacksTab(s,
                     onAdd = vm::addToWhatsApp,
                     onEdit = { vm.startEdit(it); tab = 0 },
@@ -233,15 +240,32 @@ fun AppScreen(vm: MainViewModel) {
                         modifier = Modifier.fillMaxWidth().heightIn(max = 220.dp).clip(RoundedCornerShape(12.dp)),
                         contentScale = ContentScale.Fit)
                     Spacer(Modifier.height(8.dp))
-                    Text("واتساب مبيدعمش الصوت في الملصقات، فالنسخة اللي بالصوت بتتبعت كفيديو عادي أو حالة. " +
-                        "ونسخة ملصق متحرك (من غير صوت) موجودة في الملصقات المتحركة.",
+                    Text("علشان تعمل منه ملصق بصوت: احفظه في المعرض، وبعدين في واتساب افتح الملصقات ← إنشاء ملصق ← " +
+                        "اختار الفيديو ← زرار الصوت ← الصوت الأصلي. (واتساب لسه مبيسمحش للتطبيقات تضيف ملصقات بصوت بنفسها.)",
                         style = MaterialTheme.typography.bodySmall)
+                    Spacer(Modifier.height(8.dp))
+                    OutlinedButton(onClick = { vm.shareVideo(v); videoTarget = null }, modifier = Modifier.fillMaxWidth()) {
+                        Text("ابعته كفيديو عادي")
+                    }
                 }
             },
             confirmButton = {
-                Button(onClick = { vm.shareVideo(v); videoTarget = null }) { Text("ابعته في واتساب بالصوت") }
+                Button(onClick = { vm.saveVideoToGallery(v); videoTarget = null }) { Text("احفظ في المعرض") }
             },
             dismissButton = { TextButton(onClick = { videoTarget = null }) { Text("إغلاق") } },
+        )
+    }
+
+    if (aboutOpen) {
+        AlertDialog(
+            onDismissRequest = { aboutOpen = false },
+            title = { Text("عن التطبيق") },
+            text = {
+                Text("ملصقاتي — نسخة ${BuildConfig.VERSION_NAME}\n\n" +
+                    "الباقات الجاهزة من إيموجي Noto من Google، مرخصة بـ CC BY 4.0.\n" +
+                    "https://googlefonts.github.io/noto-emoji-animation/")
+            },
+            confirmButton = { TextButton(onClick = { aboutOpen = false }) { Text("تمام") } },
         )
     }
 
@@ -283,6 +307,7 @@ private fun LibraryTab(
     onToggle: (String) -> Unit,
     onVideo: (CatVideo) -> Unit,
     onRetry: () -> Unit,
+    onAddCategory: (Category) -> Unit,
 ) {
     val cat = s.catalog
     if (cat == null) {
@@ -330,8 +355,19 @@ private fun LibraryTab(
                 val stickers = c.stickers.filter { kind == 0 || (kind == 2) == it.animated }
                 if (stickers.isEmpty() && (kind != 0 || c.videos.isEmpty())) return@forEach
                 item(key = "h_${c.id}", span = { GridItemSpan(maxLineSpan) }) {
-                    Text(c.name, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold,
-                        modifier = Modifier.padding(top = 8.dp, bottom = 2.dp))
+                    Row(Modifier.fillMaxWidth().padding(top = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Column(Modifier.weight(1f)) {
+                            Text(c.name, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                            Text("${c.stickers.size} ملصق", style = MaterialTheme.typography.bodySmall)
+                        }
+                        if (c.stickers.size >= PackStore.MIN) {
+                            FilledTonalButton(onClick = { onAddCategory(c) }) {
+                                Icon(Icons.Default.AddCircle, null, Modifier.size(18.dp))
+                                Spacer(Modifier.width(4.dp))
+                                Text("أضف الباقة كلها")
+                            }
+                        }
+                    }
                 }
                 if (kind == 0 && c.videos.isNotEmpty()) {
                     item(key = "v_${c.id}", span = { GridItemSpan(maxLineSpan) }) {

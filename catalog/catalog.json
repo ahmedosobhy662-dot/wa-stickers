@@ -1,83 +1,1939 @@
 {
  "schema": 1,
- "version": 1,
- "updated": "2026-12-18T23:52:34+00:00",
+ "version": 2,
+ "updated": "2026-12-19T10:56:29+00:00",
  "categories": [
   {
-   "id": "44015bf25ccf",
-   "name": "أمثلة",
+   "id": "707de967705f",
+   "name": "أكل وشرب",
    "stickers": [
     {
-     "id": "37564611eb9a",
-     "url": "44015bf25ccf/37564611eb9a.webp",
+     "id": "9b96c2d20788",
+     "url": "707de967705f/9b96c2d20788.webp",
+     "animated": false,
+     "emojis": [
+      "🍕"
+     ],
+     "title": "01"
+    },
+    {
+     "id": "c1a1272172ff",
+     "url": "707de967705f/c1a1272172ff.webp",
+     "animated": false,
+     "emojis": [
+      "🍔"
+     ],
+     "title": "02"
+    },
+    {
+     "id": "2a455d2a780d",
+     "url": "707de967705f/2a455d2a780d.webp",
+     "animated": false,
+     "emojis": [
+      "🍟"
+     ],
+     "title": "03"
+    },
+    {
+     "id": "4ae466f36989",
+     "url": "707de967705f/4ae466f36989.webp",
+     "animated": false,
+     "emojis": [
+      "🌭"
+     ],
+     "title": "04"
+    },
+    {
+     "id": "863c5c157a71",
+     "url": "707de967705f/863c5c157a71.webp",
+     "animated": false,
+     "emojis": [
+      "🍿"
+     ],
+     "title": "05"
+    },
+    {
+     "id": "e8005cb3ca8f",
+     "url": "707de967705f/e8005cb3ca8f.webp",
+     "animated": false,
+     "emojis": [
+      "🍩"
+     ],
+     "title": "06"
+    },
+    {
+     "id": "49b81bef51cc",
+     "url": "707de967705f/49b81bef51cc.webp",
+     "animated": false,
+     "emojis": [
+      "🍪"
+     ],
+     "title": "07"
+    },
+    {
+     "id": "40f7125e020a",
+     "url": "707de967705f/40f7125e020a.webp",
+     "animated": false,
+     "emojis": [
+      "🍰"
+     ],
+     "title": "08"
+    },
+    {
+     "id": "6b1ce8a4feb4",
+     "url": "707de967705f/6b1ce8a4feb4.webp",
+     "animated": false,
+     "emojis": [
+      "🍦"
+     ],
+     "title": "09"
+    },
+    {
+     "id": "2221daafd3c3",
+     "url": "707de967705f/2221daafd3c3.webp",
+     "animated": false,
+     "emojis": [
+      "🍉"
+     ],
+     "title": "10"
+    },
+    {
+     "id": "7c7894ae5064",
+     "url": "707de967705f/7c7894ae5064.webp",
+     "animated": false,
+     "emojis": [
+      "🍓"
+     ],
+     "title": "11"
+    },
+    {
+     "id": "db54306abd6f",
+     "url": "707de967705f/db54306abd6f.webp",
+     "animated": false,
+     "emojis": [
+      "🍌"
+     ],
+     "title": "12"
+    },
+    {
+     "id": "49d0aebe5a1d",
+     "url": "707de967705f/49d0aebe5a1d.webp",
+     "animated": false,
+     "emojis": [
+      "🍎"
+     ],
+     "title": "13"
+    },
+    {
+     "id": "dce9e4dc60d4",
+     "url": "707de967705f/dce9e4dc60d4.webp",
+     "animated": false,
+     "emojis": [
+      "☕"
+     ],
+     "title": "14"
+    },
+    {
+     "id": "897c2ea8b328",
+     "url": "707de967705f/897c2ea8b328.webp",
+     "animated": false,
+     "emojis": [
+      "🍵"
+     ],
+     "title": "15"
+    },
+    {
+     "id": "efc4e3ddc305",
+     "url": "707de967705f/efc4e3ddc305.webp",
+     "animated": false,
+     "emojis": [
+      "🥤"
+     ],
+     "title": "16"
+    },
+    {
+     "id": "8afbd18eef2e",
+     "url": "707de967705f/8afbd18eef2e.webp",
+     "animated": false,
+     "emojis": [
+      "🧃"
+     ],
+     "title": "17"
+    },
+    {
+     "id": "64c018b73d83",
+     "url": "707de967705f/64c018b73d83.webp",
+     "animated": false,
+     "emojis": [
+      "🥗"
+     ],
+     "title": "18"
+    },
+    {
+     "id": "72352e2607e4",
+     "url": "707de967705f/72352e2607e4.webp",
+     "animated": false,
+     "emojis": [
+      "🍝"
+     ],
+     "title": "19"
+    },
+    {
+     "id": "af15cd8e57de",
+     "url": "707de967705f/af15cd8e57de.webp",
+     "animated": false,
+     "emojis": [
+      "🍲"
+     ],
+     "title": "20"
+    },
+    {
+     "id": "2b8a8ddf1de2",
+     "url": "707de967705f/2b8a8ddf1de2.webp",
+     "animated": false,
+     "emojis": [
+      "🌮"
+     ],
+     "title": "21"
+    },
+    {
+     "id": "7704f84d7340",
+     "url": "707de967705f/7704f84d7340.webp",
+     "animated": false,
+     "emojis": [
+      "🍫"
+     ],
+     "title": "22"
+    },
+    {
+     "id": "2dc7a76ddbc6",
+     "url": "707de967705f/2dc7a76ddbc6.webp",
+     "animated": false,
+     "emojis": [
+      "🥞"
+     ],
+     "title": "23"
+    },
+    {
+     "id": "b51974b478f5",
+     "url": "707de967705f/b51974b478f5.webp",
+     "animated": false,
+     "emojis": [
+      "🧁"
+     ],
+     "title": "24"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "b40a38882717",
+   "name": "احتفال ومناسبات",
+   "stickers": [
+    {
+     "id": "d561b426f282",
+     "url": "b40a38882717/d561b426f282.webp",
+     "animated": true,
+     "emojis": [
+      "🎉"
+     ],
+     "title": "01"
+    },
+    {
+     "id": "59fe54739093",
+     "url": "b40a38882717/59fe54739093.webp",
+     "animated": true,
+     "emojis": [
+      "🎊"
+     ],
+     "title": "02"
+    },
+    {
+     "id": "6aa8d8c0c78c",
+     "url": "b40a38882717/6aa8d8c0c78c.webp",
+     "animated": true,
+     "emojis": [
+      "🎂"
+     ],
+     "title": "03"
+    },
+    {
+     "id": "40396e88caf1",
+     "url": "b40a38882717/40396e88caf1.webp",
+     "animated": true,
+     "emojis": [
+      "🎁"
+     ],
+     "title": "04"
+    },
+    {
+     "id": "a2d4c01e4792",
+     "url": "b40a38882717/a2d4c01e4792.webp",
+     "animated": true,
+     "emojis": [
+      "🎈"
+     ],
+     "title": "05"
+    },
+    {
+     "id": "9323744174de",
+     "url": "b40a38882717/9323744174de.webp",
+     "animated": true,
+     "emojis": [
+      "✨"
+     ],
+     "title": "06"
+    },
+    {
+     "id": "6db8f69ebf83",
+     "url": "b40a38882717/6db8f69ebf83.webp",
+     "animated": true,
+     "emojis": [
+      "🌟"
+     ],
+     "title": "07"
+    },
+    {
+     "id": "8894382cfe09",
+     "url": "b40a38882717/8894382cfe09.webp",
+     "animated": true,
+     "emojis": [
+      "💫"
+     ],
+     "title": "08"
+    },
+    {
+     "id": "73b1ec143e16",
+     "url": "b40a38882717/73b1ec143e16.webp",
+     "animated": true,
+     "emojis": [
+      "🔥"
+     ],
+     "title": "09"
+    },
+    {
+     "id": "494518aab33e",
+     "url": "b40a38882717/494518aab33e.webp",
+     "animated": true,
+     "emojis": [
+      "🏆"
+     ],
+     "title": "10"
+    },
+    {
+     "id": "b1ba9ea43010",
+     "url": "b40a38882717/b1ba9ea43010.webp",
+     "animated": true,
+     "emojis": [
+      "🥇"
+     ],
+     "title": "11"
+    },
+    {
+     "id": "ba639333d2f2",
+     "url": "b40a38882717/ba639333d2f2.webp",
+     "animated": true,
+     "emojis": [
+      "🎆"
+     ],
+     "title": "12"
+    },
+    {
+     "id": "b2dbc376c305",
+     "url": "b40a38882717/b2dbc376c305.webp",
+     "animated": true,
+     "emojis": [
+      "🌞"
+     ],
+     "title": "15"
+    },
+    {
+     "id": "57eb99c48088",
+     "url": "b40a38882717/57eb99c48088.webp",
+     "animated": true,
+     "emojis": [
+      "🌈"
+     ],
+     "title": "16"
+    },
+    {
+     "id": "3c168a8b7955",
+     "url": "b40a38882717/3c168a8b7955.webp",
+     "animated": true,
+     "emojis": [
+      "⭐"
+     ],
+     "title": "17"
+    },
+    {
+     "id": "f4db556e340f",
+     "url": "b40a38882717/f4db556e340f.webp",
+     "animated": true,
+     "emojis": [
+      "🚀"
+     ],
+     "title": "18"
+    },
+    {
+     "id": "0be2c12e772e",
+     "url": "b40a38882717/0be2c12e772e.webp",
+     "animated": true,
+     "emojis": [
+      "💥"
+     ],
+     "title": "19"
+    },
+    {
+     "id": "7deddc92d1f0",
+     "url": "b40a38882717/7deddc92d1f0.webp",
+     "animated": true,
+     "emojis": [
+      "💡"
+     ],
+     "title": "20"
+    },
+    {
+     "id": "30e02d39910a",
+     "url": "b40a38882717/30e02d39910a.webp",
+     "animated": true,
+     "emojis": [
+      "🔔"
+     ],
+     "title": "21"
+    },
+    {
+     "id": "57cd7d3316aa",
+     "url": "b40a38882717/57cd7d3316aa.webp",
+     "animated": true,
+     "emojis": [
+      "🎶"
+     ],
+     "title": "22"
+    },
+    {
+     "id": "4572a4250971",
+     "url": "b40a38882717/4572a4250971.webp",
+     "animated": true,
+     "emojis": [
+      "⚡"
+     ],
+     "title": "23"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "5cd1eba78829",
+   "name": "حب ومشاعر",
+   "stickers": [
+    {
+     "id": "84e40b17acdf",
+     "url": "5cd1eba78829/84e40b17acdf.webp",
      "animated": true,
      "emojis": [
       "😍"
      ],
-     "title": "بحبك متحرك"
+     "title": "01"
     },
     {
-     "id": "c730a60fedf4",
-     "url": "44015bf25ccf/c730a60fedf4.webp",
+     "id": "530d64c3a8e6",
+     "url": "5cd1eba78829/530d64c3a8e6.webp",
+     "animated": true,
+     "emojis": [
+      "🥰"
+     ],
+     "title": "02"
+    },
+    {
+     "id": "20d547333f57",
+     "url": "5cd1eba78829/20d547333f57.webp",
+     "animated": true,
+     "emojis": [
+      "😘"
+     ],
+     "title": "03"
+    },
+    {
+     "id": "ccedd31a9100",
+     "url": "5cd1eba78829/ccedd31a9100.webp",
+     "animated": true,
+     "emojis": [
+      "😗"
+     ],
+     "title": "04"
+    },
+    {
+     "id": "bd662b5d3c8c",
+     "url": "5cd1eba78829/bd662b5d3c8c.webp",
+     "animated": true,
+     "emojis": [
+      "😚"
+     ],
+     "title": "05"
+    },
+    {
+     "id": "94ddd51f263e",
+     "url": "5cd1eba78829/94ddd51f263e.webp",
+     "animated": true,
+     "emojis": [
+      "😻"
+     ],
+     "title": "06"
+    },
+    {
+     "id": "0b514e4ca1ad",
+     "url": "5cd1eba78829/0b514e4ca1ad.webp",
+     "animated": true,
+     "emojis": [
+      "❤️"
+     ],
+     "title": "07"
+    },
+    {
+     "id": "3bd945fc6671",
+     "url": "5cd1eba78829/3bd945fc6671.webp",
+     "animated": true,
+     "emojis": [
+      "🧡"
+     ],
+     "title": "08"
+    },
+    {
+     "id": "accf5f860a28",
+     "url": "5cd1eba78829/accf5f860a28.webp",
+     "animated": true,
+     "emojis": [
+      "💛"
+     ],
+     "title": "09"
+    },
+    {
+     "id": "888b5ba9443c",
+     "url": "5cd1eba78829/888b5ba9443c.webp",
+     "animated": true,
+     "emojis": [
+      "💚"
+     ],
+     "title": "10"
+    },
+    {
+     "id": "b5dd02e72578",
+     "url": "5cd1eba78829/b5dd02e72578.webp",
+     "animated": true,
+     "emojis": [
+      "💙"
+     ],
+     "title": "11"
+    },
+    {
+     "id": "3d93492ec1f1",
+     "url": "5cd1eba78829/3d93492ec1f1.webp",
+     "animated": true,
+     "emojis": [
+      "💜"
+     ],
+     "title": "12"
+    },
+    {
+     "id": "eb044ba9c914",
+     "url": "5cd1eba78829/eb044ba9c914.webp",
+     "animated": true,
+     "emojis": [
+      "🖤"
+     ],
+     "title": "13"
+    },
+    {
+     "id": "8d66ed5084bb",
+     "url": "5cd1eba78829/8d66ed5084bb.webp",
+     "animated": true,
+     "emojis": [
+      "🤍"
+     ],
+     "title": "14"
+    },
+    {
+     "id": "4e7c0a6e264e",
+     "url": "5cd1eba78829/4e7c0a6e264e.webp",
+     "animated": true,
+     "emojis": [
+      "💔"
+     ],
+     "title": "15"
+    },
+    {
+     "id": "003cec1704cd",
+     "url": "5cd1eba78829/003cec1704cd.webp",
+     "animated": true,
+     "emojis": [
+      "💖"
+     ],
+     "title": "16"
+    },
+    {
+     "id": "03a89e4d4099",
+     "url": "5cd1eba78829/03a89e4d4099.webp",
+     "animated": true,
+     "emojis": [
+      "💗"
+     ],
+     "title": "17"
+    },
+    {
+     "id": "2b3340b97662",
+     "url": "5cd1eba78829/2b3340b97662.webp",
+     "animated": true,
+     "emojis": [
+      "💓"
+     ],
+     "title": "18"
+    },
+    {
+     "id": "c352944acc1f",
+     "url": "5cd1eba78829/c352944acc1f.webp",
+     "animated": true,
+     "emojis": [
+      "💕"
+     ],
+     "title": "19"
+    },
+    {
+     "id": "ceeac7840198",
+     "url": "5cd1eba78829/ceeac7840198.webp",
+     "animated": true,
+     "emojis": [
+      "💞"
+     ],
+     "title": "20"
+    },
+    {
+     "id": "1b8f6cb4bda2",
+     "url": "5cd1eba78829/1b8f6cb4bda2.webp",
+     "animated": true,
+     "emojis": [
+      "💘"
+     ],
+     "title": "21"
+    },
+    {
+     "id": "ef7f4e6785ab",
+     "url": "5cd1eba78829/ef7f4e6785ab.webp",
+     "animated": true,
+     "emojis": [
+      "💋"
+     ],
+     "title": "22"
+    },
+    {
+     "id": "e630e2693a47",
+     "url": "5cd1eba78829/e630e2693a47.webp",
+     "animated": true,
+     "emojis": [
+      "🌹"
+     ],
+     "title": "23"
+    },
+    {
+     "id": "72bc74be8d6c",
+     "url": "5cd1eba78829/72bc74be8d6c.webp",
+     "animated": true,
+     "emojis": [
+      "🤗"
+     ],
+     "title": "24"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "1a27ebf59bfa",
+   "name": "حيوانات",
+   "stickers": [
+    {
+     "id": "ba19fefbcbbf",
+     "url": "1a27ebf59bfa/ba19fefbcbbf.webp",
+     "animated": true,
+     "emojis": [
+      "🐱"
+     ],
+     "title": "01"
+    },
+    {
+     "id": "0336f7b67897",
+     "url": "1a27ebf59bfa/0336f7b67897.webp",
+     "animated": true,
+     "emojis": [
+      "🦁"
+     ],
+     "title": "03"
+    },
+    {
+     "id": "4d181a4f051f",
+     "url": "1a27ebf59bfa/4d181a4f051f.webp",
+     "animated": true,
+     "emojis": [
+      "🙈"
+     ],
+     "title": "06"
+    },
+    {
+     "id": "2ca2633c4e08",
+     "url": "1a27ebf59bfa/2ca2633c4e08.webp",
+     "animated": true,
+     "emojis": [
+      "🙉"
+     ],
+     "title": "07"
+    },
+    {
+     "id": "83326af6a621",
+     "url": "1a27ebf59bfa/83326af6a621.webp",
+     "animated": true,
+     "emojis": [
+      "🙊"
+     ],
+     "title": "08"
+    },
+    {
+     "id": "bae31ed9b22c",
+     "url": "1a27ebf59bfa/bae31ed9b22c.webp",
+     "animated": true,
+     "emojis": [
+      "🦄"
+     ],
+     "title": "09"
+    },
+    {
+     "id": "329237d9f750",
+     "url": "1a27ebf59bfa/329237d9f750.webp",
+     "animated": true,
+     "emojis": [
+      "🦋"
+     ],
+     "title": "10"
+    },
+    {
+     "id": "d6a91060afa8",
+     "url": "1a27ebf59bfa/d6a91060afa8.webp",
+     "animated": true,
+     "emojis": [
+      "🐧"
+     ],
+     "title": "11"
+    },
+    {
+     "id": "e22dd096ea23",
+     "url": "1a27ebf59bfa/e22dd096ea23.webp",
+     "animated": true,
+     "emojis": [
+      "🐢"
+     ],
+     "title": "12"
+    },
+    {
+     "id": "90f6893f6e5f",
+     "url": "1a27ebf59bfa/90f6893f6e5f.webp",
+     "animated": true,
+     "emojis": [
+      "🐍"
+     ],
+     "title": "13"
+    },
+    {
+     "id": "c48761eb4267",
+     "url": "1a27ebf59bfa/c48761eb4267.webp",
+     "animated": true,
+     "emojis": [
+      "🐙"
+     ],
+     "title": "14"
+    },
+    {
+     "id": "38f61908f6a2",
+     "url": "1a27ebf59bfa/38f61908f6a2.webp",
+     "animated": true,
+     "emojis": [
+      "🐬"
+     ],
+     "title": "15"
+    },
+    {
+     "id": "52c2b5151b7e",
+     "url": "1a27ebf59bfa/52c2b5151b7e.webp",
+     "animated": true,
+     "emojis": [
+      "🐳"
+     ],
+     "title": "16"
+    },
+    {
+     "id": "4898372997fb",
+     "url": "1a27ebf59bfa/4898372997fb.webp",
+     "animated": true,
+     "emojis": [
+      "🦈"
+     ],
+     "title": "17"
+    },
+    {
+     "id": "453b138342af",
+     "url": "1a27ebf59bfa/453b138342af.webp",
+     "animated": true,
+     "emojis": [
+      "🐓"
+     ],
+     "title": "18"
+    },
+    {
+     "id": "d5f51c41aa81",
+     "url": "1a27ebf59bfa/d5f51c41aa81.webp",
+     "animated": true,
+     "emojis": [
+      "🦉"
+     ],
+     "title": "21"
+    },
+    {
+     "id": "a2f3bcc56889",
+     "url": "1a27ebf59bfa/a2f3bcc56889.webp",
+     "animated": true,
+     "emojis": [
+      "🐌"
+     ],
+     "title": "22"
+    },
+    {
+     "id": "03527d6ccc26",
+     "url": "1a27ebf59bfa/03527d6ccc26.webp",
+     "animated": true,
+     "emojis": [
+      "🐝"
+     ],
+     "title": "23"
+    },
+    {
+     "id": "df238c1d28ca",
+     "url": "1a27ebf59bfa/df238c1d28ca.webp",
+     "animated": true,
+     "emojis": [
+      "🐾"
+     ],
+     "title": "24"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "12a752891c36",
+   "name": "ردود سريعة",
+   "stickers": [
+    {
+     "id": "7c8a84fe4ace",
+     "url": "12a752891c36/7c8a84fe4ace.webp",
+     "animated": true,
+     "emojis": [
+      "👍"
+     ],
+     "title": "01"
+    },
+    {
+     "id": "d382cb29a4ac",
+     "url": "12a752891c36/d382cb29a4ac.webp",
+     "animated": true,
+     "emojis": [
+      "👎"
+     ],
+     "title": "02"
+    },
+    {
+     "id": "19b99dcc1ce4",
+     "url": "12a752891c36/19b99dcc1ce4.webp",
+     "animated": true,
+     "emojis": [
+      "👏"
+     ],
+     "title": "03"
+    },
+    {
+     "id": "a0ab44927d7e",
+     "url": "12a752891c36/a0ab44927d7e.webp",
+     "animated": true,
+     "emojis": [
+      "🙏"
+     ],
+     "title": "04"
+    },
+    {
+     "id": "5edfa969d14e",
+     "url": "12a752891c36/5edfa969d14e.webp",
+     "animated": true,
+     "emojis": [
+      "👋"
+     ],
+     "title": "05"
+    },
+    {
+     "id": "ad449fe3587b",
+     "url": "12a752891c36/ad449fe3587b.webp",
+     "animated": true,
+     "emojis": [
+      "✌️"
+     ],
+     "title": "06"
+    },
+    {
+     "id": "16028b61ed2d",
+     "url": "12a752891c36/16028b61ed2d.webp",
+     "animated": true,
+     "emojis": [
+      "🤞"
+     ],
+     "title": "07"
+    },
+    {
+     "id": "ceaa99466d76",
+     "url": "12a752891c36/ceaa99466d76.webp",
+     "animated": true,
+     "emojis": [
+      "👌"
+     ],
+     "title": "08"
+    },
+    {
+     "id": "c7e3d26983c2",
+     "url": "12a752891c36/c7e3d26983c2.webp",
+     "animated": true,
+     "emojis": [
+      "💪"
+     ],
+     "title": "09"
+    },
+    {
+     "id": "9710fc18e742",
+     "url": "12a752891c36/9710fc18e742.webp",
+     "animated": true,
+     "emojis": [
+      "🙌"
+     ],
+     "title": "10"
+    },
+    {
+     "id": "3e114532e598",
+     "url": "12a752891c36/3e114532e598.webp",
+     "animated": true,
+     "emojis": [
+      "🤝"
+     ],
+     "title": "11"
+    },
+    {
+     "id": "e1308923fb79",
+     "url": "12a752891c36/e1308923fb79.webp",
+     "animated": true,
+     "emojis": [
+      "👊"
+     ],
+     "title": "12"
+    },
+    {
+     "id": "991849ba36a8",
+     "url": "12a752891c36/991849ba36a8.webp",
+     "animated": true,
+     "emojis": [
+      "✋"
+     ],
+     "title": "13"
+    },
+    {
+     "id": "74f7fa0ad7ce",
+     "url": "12a752891c36/74f7fa0ad7ce.webp",
+     "animated": true,
+     "emojis": [
+      "👉"
+     ],
+     "title": "14"
+    },
+    {
+     "id": "d584fc774092",
+     "url": "12a752891c36/d584fc774092.webp",
+     "animated": true,
+     "emojis": [
+      "👈"
+     ],
+     "title": "15"
+    },
+    {
+     "id": "1c69d2f89d14",
+     "url": "12a752891c36/1c69d2f89d14.webp",
+     "animated": true,
+     "emojis": [
+      "👆"
+     ],
+     "title": "16"
+    },
+    {
+     "id": "de31a3a984a3",
+     "url": "12a752891c36/de31a3a984a3.webp",
+     "animated": true,
+     "emojis": [
+      "👇"
+     ],
+     "title": "17"
+    },
+    {
+     "id": "a5a3353ea56c",
+     "url": "12a752891c36/a5a3353ea56c.webp",
+     "animated": true,
+     "emojis": [
+      "🤙"
+     ],
+     "title": "18"
+    },
+    {
+     "id": "f76b24cf987c",
+     "url": "12a752891c36/f76b24cf987c.webp",
+     "animated": true,
+     "emojis": [
+      "🤘"
+     ],
+     "title": "19"
+    },
+    {
+     "id": "95fa5c4e955b",
+     "url": "12a752891c36/95fa5c4e955b.webp",
+     "animated": true,
+     "emojis": [
+      "🫶"
+     ],
+     "title": "20"
+    },
+    {
+     "id": "a54399a23b9e",
+     "url": "12a752891c36/a54399a23b9e.webp",
+     "animated": true,
+     "emojis": [
+      "✅"
+     ],
+     "title": "21"
+    },
+    {
+     "id": "d4bb1d9c7bac",
+     "url": "12a752891c36/d4bb1d9c7bac.webp",
+     "animated": true,
+     "emojis": [
+      "❌"
+     ],
+     "title": "22"
+    },
+    {
+     "id": "8b45e11ff815",
+     "url": "12a752891c36/8b45e11ff815.webp",
+     "animated": true,
+     "emojis": [
+      "❓"
+     ],
+     "title": "23"
+    },
+    {
+     "id": "83a599b44e51",
+     "url": "12a752891c36/83a599b44e51.webp",
+     "animated": true,
+     "emojis": [
+      "💯"
+     ],
+     "title": "24"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "cb8ce8921549",
+   "name": "رموز وإشارات",
+   "stickers": [
+    {
+     "id": "170c9a699285",
+     "url": "cb8ce8921549/170c9a699285.webp",
+     "animated": false,
+     "emojis": [
+      "✅"
+     ],
+     "title": "01"
+    },
+    {
+     "id": "7b1a37f9fcc6",
+     "url": "cb8ce8921549/7b1a37f9fcc6.webp",
+     "animated": false,
+     "emojis": [
+      "❌"
+     ],
+     "title": "02"
+    },
+    {
+     "id": "9c735f551cf2",
+     "url": "cb8ce8921549/9c735f551cf2.webp",
+     "animated": false,
+     "emojis": [
+      "⭐"
+     ],
+     "title": "03"
+    },
+    {
+     "id": "a76022e921a1",
+     "url": "cb8ce8921549/a76022e921a1.webp",
+     "animated": false,
+     "emojis": [
+      "❗"
+     ],
+     "title": "04"
+    },
+    {
+     "id": "232d8e32333f",
+     "url": "cb8ce8921549/232d8e32333f.webp",
+     "animated": false,
+     "emojis": [
+      "❓"
+     ],
+     "title": "05"
+    },
+    {
+     "id": "4fcb331def95",
+     "url": "cb8ce8921549/4fcb331def95.webp",
+     "animated": false,
+     "emojis": [
+      "💯"
+     ],
+     "title": "06"
+    },
+    {
+     "id": "1154903c2e5d",
+     "url": "cb8ce8921549/1154903c2e5d.webp",
+     "animated": false,
+     "emojis": [
+      "🔥"
+     ],
+     "title": "07"
+    },
+    {
+     "id": "9ce221a83967",
+     "url": "cb8ce8921549/9ce221a83967.webp",
+     "animated": false,
+     "emojis": [
+      "💤"
+     ],
+     "title": "08"
+    },
+    {
+     "id": "46f44cdec35d",
+     "url": "cb8ce8921549/46f44cdec35d.webp",
+     "animated": false,
+     "emojis": [
+      "💬"
+     ],
+     "title": "09"
+    },
+    {
+     "id": "e98397da3b97",
+     "url": "cb8ce8921549/e98397da3b97.webp",
+     "animated": false,
+     "emojis": [
+      "💥"
+     ],
+     "title": "10"
+    },
+    {
+     "id": "2fe2f3f12165",
+     "url": "cb8ce8921549/2fe2f3f12165.webp",
+     "animated": false,
+     "emojis": [
+      "💢"
+     ],
+     "title": "11"
+    },
+    {
+     "id": "4bf6ff96c584",
+     "url": "cb8ce8921549/4bf6ff96c584.webp",
+     "animated": false,
+     "emojis": [
+      "💦"
+     ],
+     "title": "12"
+    },
+    {
+     "id": "5d6637b3fa2e",
+     "url": "cb8ce8921549/5d6637b3fa2e.webp",
+     "animated": false,
+     "emojis": [
+      "💨"
+     ],
+     "title": "13"
+    },
+    {
+     "id": "c40bd9e5deae",
+     "url": "cb8ce8921549/c40bd9e5deae.webp",
+     "animated": false,
+     "emojis": [
+      "🚫"
+     ],
+     "title": "14"
+    },
+    {
+     "id": "e0b12614dc0d",
+     "url": "cb8ce8921549/e0b12614dc0d.webp",
+     "animated": false,
+     "emojis": [
+      "⚠"
+     ],
+     "title": "15"
+    },
+    {
+     "id": "ea6b3cddb224",
+     "url": "cb8ce8921549/ea6b3cddb224.webp",
+     "animated": false,
+     "emojis": [
+      "🆗"
+     ],
+     "title": "16"
+    },
+    {
+     "id": "603ca9f2ca4c",
+     "url": "cb8ce8921549/603ca9f2ca4c.webp",
+     "animated": false,
+     "emojis": [
+      "🆕"
+     ],
+     "title": "17"
+    },
+    {
+     "id": "8e3a6c83fece",
+     "url": "cb8ce8921549/8e3a6c83fece.webp",
+     "animated": false,
+     "emojis": [
+      "🆘"
+     ],
+     "title": "18"
+    },
+    {
+     "id": "9ecd2872e864",
+     "url": "cb8ce8921549/9ecd2872e864.webp",
+     "animated": false,
+     "emojis": [
+      "🎵"
+     ],
+     "title": "19"
+    },
+    {
+     "id": "b6993ed33ec8",
+     "url": "cb8ce8921549/b6993ed33ec8.webp",
+     "animated": false,
+     "emojis": [
+      "📌"
+     ],
+     "title": "20"
+    },
+    {
+     "id": "0da19801cf9a",
+     "url": "cb8ce8921549/0da19801cf9a.webp",
+     "animated": false,
+     "emojis": [
+      "📸"
+     ],
+     "title": "21"
+    },
+    {
+     "id": "e20721bf0287",
+     "url": "cb8ce8921549/e20721bf0287.webp",
+     "animated": false,
+     "emojis": [
+      "📞"
+     ],
+     "title": "22"
+    },
+    {
+     "id": "5238209c9931",
+     "url": "cb8ce8921549/5238209c9931.webp",
+     "animated": false,
+     "emojis": [
+      "🙂"
+     ],
+     "title": "23 ⏳"
+    },
+    {
+     "id": "1ce2bea30b51",
+     "url": "cb8ce8921549/1ce2bea30b51.webp",
+     "animated": false,
+     "emojis": [
+      "🔊"
+     ],
+     "title": "24"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "29f89f96f996",
+   "name": "زعل وتعب",
+   "stickers": [
+    {
+     "id": "399780aa57ac",
+     "url": "29f89f96f996/399780aa57ac.webp",
+     "animated": true,
+     "emojis": [
+      "😢"
+     ],
+     "title": "01"
+    },
+    {
+     "id": "f473568377c3",
+     "url": "29f89f96f996/f473568377c3.webp",
+     "animated": true,
+     "emojis": [
+      "😭"
+     ],
+     "title": "02"
+    },
+    {
+     "id": "c48347664d12",
+     "url": "29f89f96f996/c48347664d12.webp",
+     "animated": true,
+     "emojis": [
+      "😔"
+     ],
+     "title": "03"
+    },
+    {
+     "id": "699313778b3f",
+     "url": "29f89f96f996/699313778b3f.webp",
+     "animated": true,
+     "emojis": [
+      "😞"
+     ],
+     "title": "04"
+    },
+    {
+     "id": "abab8d91cc7d",
+     "url": "29f89f96f996/abab8d91cc7d.webp",
+     "animated": true,
+     "emojis": [
+      "😟"
+     ],
+     "title": "05"
+    },
+    {
+     "id": "f0b2e8a68e3a",
+     "url": "29f89f96f996/f0b2e8a68e3a.webp",
+     "animated": true,
+     "emojis": [
+      "😕"
+     ],
+     "title": "06"
+    },
+    {
+     "id": "c74ab77bb37b",
+     "url": "29f89f96f996/c74ab77bb37b.webp",
+     "animated": true,
+     "emojis": [
+      "🙁"
+     ],
+     "title": "07"
+    },
+    {
+     "id": "f46b0cc64c53",
+     "url": "29f89f96f996/f46b0cc64c53.webp",
+     "animated": true,
+     "emojis": [
+      "☹️"
+     ],
+     "title": "08"
+    },
+    {
+     "id": "1625bd124013",
+     "url": "29f89f96f996/1625bd124013.webp",
+     "animated": true,
+     "emojis": [
+      "😣"
+     ],
+     "title": "09"
+    },
+    {
+     "id": "db71ac6441f5",
+     "url": "29f89f96f996/db71ac6441f5.webp",
+     "animated": true,
+     "emojis": [
+      "😖"
+     ],
+     "title": "10"
+    },
+    {
+     "id": "004706acf116",
+     "url": "29f89f96f996/004706acf116.webp",
+     "animated": true,
+     "emojis": [
+      "😫"
+     ],
+     "title": "11"
+    },
+    {
+     "id": "3d6c6f03dd27",
+     "url": "29f89f96f996/3d6c6f03dd27.webp",
+     "animated": true,
+     "emojis": [
+      "😩"
+     ],
+     "title": "12"
+    },
+    {
+     "id": "6ebfbaa1f6ce",
+     "url": "29f89f96f996/6ebfbaa1f6ce.webp",
+     "animated": true,
+     "emojis": [
+      "🥺"
+     ],
+     "title": "13"
+    },
+    {
+     "id": "4c780a46d9af",
+     "url": "29f89f96f996/4c780a46d9af.webp",
+     "animated": true,
+     "emojis": [
+      "😥"
+     ],
+     "title": "14"
+    },
+    {
+     "id": "cbfbe2ae4381",
+     "url": "29f89f96f996/cbfbe2ae4381.webp",
+     "animated": true,
+     "emojis": [
+      "😰"
+     ],
+     "title": "15"
+    },
+    {
+     "id": "06c3b06ae795",
+     "url": "29f89f96f996/06c3b06ae795.webp",
+     "animated": true,
+     "emojis": [
+      "😨"
+     ],
+     "title": "16"
+    },
+    {
+     "id": "f340afd6bee5",
+     "url": "29f89f96f996/f340afd6bee5.webp",
+     "animated": true,
+     "emojis": [
+      "😱"
+     ],
+     "title": "17"
+    },
+    {
+     "id": "6c9ce349b503",
+     "url": "29f89f96f996/6c9ce349b503.webp",
+     "animated": true,
+     "emojis": [
+      "😠"
+     ],
+     "title": "18"
+    },
+    {
+     "id": "5bef174fc99d",
+     "url": "29f89f96f996/5bef174fc99d.webp",
+     "animated": true,
+     "emojis": [
+      "😡"
+     ],
+     "title": "19"
+    },
+    {
+     "id": "33e26ecc6d88",
+     "url": "29f89f96f996/33e26ecc6d88.webp",
+     "animated": true,
+     "emojis": [
+      "🤬"
+     ],
+     "title": "20"
+    },
+    {
+     "id": "b50c0c2a6615",
+     "url": "29f89f96f996/b50c0c2a6615.webp",
+     "animated": true,
+     "emojis": [
+      "😤"
+     ],
+     "title": "21"
+    },
+    {
+     "id": "d62b170d78e1",
+     "url": "29f89f96f996/d62b170d78e1.webp",
+     "animated": true,
+     "emojis": [
+      "😴"
+     ],
+     "title": "22"
+    },
+    {
+     "id": "1a24225a1e0b",
+     "url": "29f89f96f996/1a24225a1e0b.webp",
+     "animated": true,
+     "emojis": [
+      "🤒"
+     ],
+     "title": "23"
+    },
+    {
+     "id": "8857573d738f",
+     "url": "29f89f96f996/8857573d738f.webp",
+     "animated": true,
+     "emojis": [
+      "🤢"
+     ],
+     "title": "24"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "afd3f31a68ac",
+   "name": "ضحك وهزار",
+   "stickers": [
+    {
+     "id": "621add8a4f2c",
+     "url": "afd3f31a68ac/621add8a4f2c.webp",
+     "animated": true,
+     "emojis": [
+      "😀"
+     ],
+     "title": "01"
+    },
+    {
+     "id": "2d18e5d3a5fe",
+     "url": "afd3f31a68ac/2d18e5d3a5fe.webp",
+     "animated": true,
+     "emojis": [
+      "😃"
+     ],
+     "title": "02"
+    },
+    {
+     "id": "aabad1aa331f",
+     "url": "afd3f31a68ac/aabad1aa331f.webp",
+     "animated": true,
+     "emojis": [
+      "😄"
+     ],
+     "title": "03"
+    },
+    {
+     "id": "444908c1eff5",
+     "url": "afd3f31a68ac/444908c1eff5.webp",
+     "animated": true,
+     "emojis": [
+      "😁"
+     ],
+     "title": "04"
+    },
+    {
+     "id": "049d4f5b5a6a",
+     "url": "afd3f31a68ac/049d4f5b5a6a.webp",
      "animated": true,
      "emojis": [
       "😆"
      ],
-     "title": "بنط"
+     "title": "05"
     },
     {
-     "id": "aa9744ef0de2",
-     "url": "44015bf25ccf/aa9744ef0de2.webp",
-     "animated": false,
+     "id": "50650e54ce34",
+     "url": "afd3f31a68ac/50650e54ce34.webp",
+     "animated": true,
      "emojis": [
-      "😢"
+      "😅"
      ],
-     "title": "زعلان"
+     "title": "06"
     },
     {
-     "id": "9a0645f09688",
-     "url": "44015bf25ccf/9a0645f09688.webp",
-     "animated": false,
+     "id": "f724588ef66c",
+     "url": "afd3f31a68ac/f724588ef66c.webp",
+     "animated": true,
      "emojis": [
-      "😄"
+      "😂"
      ],
-     "title": "ضحكة"
+     "title": "07"
     },
     {
-     "id": "840e1f8ec74e",
-     "url": "44015bf25ccf/840e1f8ec74e.webp",
-     "animated": false,
+     "id": "cfb11bbca1e1",
+     "url": "afd3f31a68ac/cfb11bbca1e1.webp",
+     "animated": true,
+     "emojis": [
+      "🤣"
+     ],
+     "title": "08"
+    },
+    {
+     "id": "3e745333b539",
+     "url": "afd3f31a68ac/3e745333b539.webp",
+     "animated": true,
      "emojis": [
       "😉"
      ],
-     "title": "غمزة"
+     "title": "09"
     },
     {
-     "id": "a30f2fd6542f",
-     "url": "44015bf25ccf/a30f2fd6542f.webp",
+     "id": "43038cd7ed43",
+     "url": "afd3f31a68ac/43038cd7ed43.webp",
+     "animated": true,
+     "emojis": [
+      "😊"
+     ],
+     "title": "10"
+    },
+    {
+     "id": "a4bad1de6ec5",
+     "url": "afd3f31a68ac/a4bad1de6ec5.webp",
+     "animated": true,
+     "emojis": [
+      "😇"
+     ],
+     "title": "11"
+    },
+    {
+     "id": "4a8cb28a01d7",
+     "url": "afd3f31a68ac/4a8cb28a01d7.webp",
+     "animated": true,
+     "emojis": [
+      "🙃"
+     ],
+     "title": "12"
+    },
+    {
+     "id": "929fa2fb6364",
+     "url": "afd3f31a68ac/929fa2fb6364.webp",
+     "animated": true,
+     "emojis": [
+      "😜"
+     ],
+     "title": "13"
+    },
+    {
+     "id": "7778a1727b58",
+     "url": "afd3f31a68ac/7778a1727b58.webp",
+     "animated": true,
+     "emojis": [
+      "😝"
+     ],
+     "title": "14"
+    },
+    {
+     "id": "5b34abf8ab5c",
+     "url": "afd3f31a68ac/5b34abf8ab5c.webp",
+     "animated": true,
+     "emojis": [
+      "🤪"
+     ],
+     "title": "15"
+    },
+    {
+     "id": "6a541926f54d",
+     "url": "afd3f31a68ac/6a541926f54d.webp",
+     "animated": true,
+     "emojis": [
+      "😎"
+     ],
+     "title": "16"
+    },
+    {
+     "id": "a9dd67346d8e",
+     "url": "afd3f31a68ac/a9dd67346d8e.webp",
+     "animated": true,
+     "emojis": [
+      "🤓"
+     ],
+     "title": "17"
+    },
+    {
+     "id": "c9fd1398f5d7",
+     "url": "afd3f31a68ac/c9fd1398f5d7.webp",
+     "animated": true,
+     "emojis": [
+      "🥳"
+     ],
+     "title": "18"
+    },
+    {
+     "id": "04eb7a66cbbd",
+     "url": "afd3f31a68ac/04eb7a66cbbd.webp",
+     "animated": true,
+     "emojis": [
+      "🤩"
+     ],
+     "title": "19"
+    },
+    {
+     "id": "914ee0436078",
+     "url": "afd3f31a68ac/914ee0436078.webp",
+     "animated": true,
+     "emojis": [
+      "🤑"
+     ],
+     "title": "20"
+    },
+    {
+     "id": "ec4918e45498",
+     "url": "afd3f31a68ac/ec4918e45498.webp",
+     "animated": true,
+     "emojis": [
+      "🤠"
+     ],
+     "title": "21"
+    },
+    {
+     "id": "93b3eb0ec0fd",
+     "url": "afd3f31a68ac/93b3eb0ec0fd.webp",
+     "animated": true,
+     "emojis": [
+      "🤡"
+     ],
+     "title": "22"
+    },
+    {
+     "id": "0369a9599e0e",
+     "url": "afd3f31a68ac/0369a9599e0e.webp",
+     "animated": true,
+     "emojis": [
+      "👻"
+     ],
+     "title": "23"
+    },
+    {
+     "id": "fcd117254d14",
+     "url": "afd3f31a68ac/fcd117254d14.webp",
+     "animated": true,
+     "emojis": [
+      "💀"
+     ],
+     "title": "24"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "6d3901f00cf4",
+   "name": "مفاجأة وتفكير",
+   "stickers": [
+    {
+     "id": "2eff5086bdc1",
+     "url": "6d3901f00cf4/2eff5086bdc1.webp",
      "animated": true,
      "emojis": [
       "😮"
      ],
-     "title": "مفاجأة"
+     "title": "01"
     },
     {
-     "id": "6bf4d007855b",
-     "url": "44015bf25ccf/6bf4d007855b.webp",
-     "animated": false,
-     "emojis": [
-      "😮"
-     ],
-     "title": "مندهش"
-    },
-    {
-     "id": "baeb2f132de4",
-     "url": "44015bf25ccf/baeb2f132de4.webp",
+     "id": "9365d98403f6",
+     "url": "6d3901f00cf4/9365d98403f6.webp",
      "animated": true,
      "emojis": [
-      "🙂"
+      "😲"
      ],
-     "title": "هزة راس"
+     "title": "02"
+    },
+    {
+     "id": "30e7201fd845",
+     "url": "6d3901f00cf4/30e7201fd845.webp",
+     "animated": true,
+     "emojis": [
+      "😳"
+     ],
+     "title": "03"
+    },
+    {
+     "id": "b0cb54b4d347",
+     "url": "6d3901f00cf4/b0cb54b4d347.webp",
+     "animated": true,
+     "emojis": [
+      "🤯"
+     ],
+     "title": "04"
+    },
+    {
+     "id": "9ab5b45f46d3",
+     "url": "6d3901f00cf4/9ab5b45f46d3.webp",
+     "animated": true,
+     "emojis": [
+      "🤔"
+     ],
+     "title": "05"
+    },
+    {
+     "id": "c5f08e71bb3b",
+     "url": "6d3901f00cf4/c5f08e71bb3b.webp",
+     "animated": true,
+     "emojis": [
+      "🤨"
+     ],
+     "title": "06"
+    },
+    {
+     "id": "111ad86aa219",
+     "url": "6d3901f00cf4/111ad86aa219.webp",
+     "animated": true,
+     "emojis": [
+      "😐"
+     ],
+     "title": "07"
+    },
+    {
+     "id": "2faf13f1bc8f",
+     "url": "6d3901f00cf4/2faf13f1bc8f.webp",
+     "animated": true,
+     "emojis": [
+      "😑"
+     ],
+     "title": "08"
+    },
+    {
+     "id": "ee3f6f009f3b",
+     "url": "6d3901f00cf4/ee3f6f009f3b.webp",
+     "animated": true,
+     "emojis": [
+      "😶"
+     ],
+     "title": "09"
+    },
+    {
+     "id": "190059fc8853",
+     "url": "6d3901f00cf4/190059fc8853.webp",
+     "animated": true,
+     "emojis": [
+      "🙄"
+     ],
+     "title": "10"
+    },
+    {
+     "id": "e7816bf1d3a8",
+     "url": "6d3901f00cf4/e7816bf1d3a8.webp",
+     "animated": true,
+     "emojis": [
+      "😏"
+     ],
+     "title": "11"
+    },
+    {
+     "id": "a6d51aa306c3",
+     "url": "6d3901f00cf4/a6d51aa306c3.webp",
+     "animated": true,
+     "emojis": [
+      "😒"
+     ],
+     "title": "12"
+    },
+    {
+     "id": "3e088cd19260",
+     "url": "6d3901f00cf4/3e088cd19260.webp",
+     "animated": true,
+     "emojis": [
+      "🤫"
+     ],
+     "title": "13"
+    },
+    {
+     "id": "7897e4962d69",
+     "url": "6d3901f00cf4/7897e4962d69.webp",
+     "animated": true,
+     "emojis": [
+      "🤭"
+     ],
+     "title": "14"
+    },
+    {
+     "id": "259e8a7abc72",
+     "url": "6d3901f00cf4/259e8a7abc72.webp",
+     "animated": true,
+     "emojis": [
+      "🥱"
+     ],
+     "title": "15"
+    },
+    {
+     "id": "1437f4fe03b3",
+     "url": "6d3901f00cf4/1437f4fe03b3.webp",
+     "animated": true,
+     "emojis": [
+      "🥴"
+     ],
+     "title": "16"
+    },
+    {
+     "id": "cfc207bd7d65",
+     "url": "6d3901f00cf4/cfc207bd7d65.webp",
+     "animated": true,
+     "emojis": [
+      "😵"
+     ],
+     "title": "17"
+    },
+    {
+     "id": "a5ecad5be9a5",
+     "url": "6d3901f00cf4/a5ecad5be9a5.webp",
+     "animated": true,
+     "emojis": [
+      "🤥"
+     ],
+     "title": "18"
+    },
+    {
+     "id": "01c6d94ff32f",
+     "url": "6d3901f00cf4/01c6d94ff32f.webp",
+     "animated": true,
+     "emojis": [
+      "🫡"
+     ],
+     "title": "19"
+    },
+    {
+     "id": "6b28e078551f",
+     "url": "6d3901f00cf4/6b28e078551f.webp",
+     "animated": true,
+     "emojis": [
+      "🫢"
+     ],
+     "title": "20"
+    },
+    {
+     "id": "7049c7b80b95",
+     "url": "6d3901f00cf4/7049c7b80b95.webp",
+     "animated": true,
+     "emojis": [
+      "🫣"
+     ],
+     "title": "21"
+    },
+    {
+     "id": "4b505714181f",
+     "url": "6d3901f00cf4/4b505714181f.webp",
+     "animated": true,
+     "emojis": [
+      "🤐"
+     ],
+     "title": "22"
+    },
+    {
+     "id": "ce2f385e6af5",
+     "url": "6d3901f00cf4/ce2f385e6af5.webp",
+     "animated": true,
+     "emojis": [
+      "🧐"
+     ],
+     "title": "23"
+    },
+    {
+     "id": "37b919af4b12",
+     "url": "6d3901f00cf4/37b919af4b12.webp",
+     "animated": true,
+     "emojis": [
+      "😬"
+     ],
+     "title": "24"
     }
    ],
    "videos": []
