@@ -6,7 +6,7 @@
 
 رابط التحميل الثابت (دايمًا آخر نسخة):
 
-`https://github.com/<اسم-الحساب>/<اسم-المستودع>/releases/latest/download/mulsaqati.apk`
+https://github.com/ahmedosobhy662-dot/wa-stickers/releases/latest/download/mulsaqati.apk
 
 ابعت الرابط ده لأي حد. وقت التثبيت أندرويد هيطلب تسمح بـ"التثبيت من مصادر غير معروفة"، وده طبيعي لأن التطبيق مش من جوجل بلاي.
 
